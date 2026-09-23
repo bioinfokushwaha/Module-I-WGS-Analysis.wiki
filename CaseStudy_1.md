@@ -1,9 +1,10 @@
 * Data Visualization
 * Purpose : To understand data and explore hidden pattern
 *  Requirement: data :(variable, vector, matrix, Df,List)
-* Possibility 1: Create dataset 
-*              2: Use built-in dataset
-*              3: import dataset
+### Possibility1
+### 1: Create dataset 
+### 2: Use built-in dataset
+### 3: import dataset
 * use plot function plot ()
   plot(1)
   plot(1:10)
