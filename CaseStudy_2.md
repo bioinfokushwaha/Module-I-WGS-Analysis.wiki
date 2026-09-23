@@ -1,9 +1,9 @@
 ## Plotting with dataset
 ## Purpose : To understand data and explore hidden pattern
-# Requirement: data :(variable, vector, matrix, Df,List)
-# Possibility 1: Create dataset 
-#             2: Use built-in dataset
-#             3: import dataset
+## Requirement: data :(variable, vector, matrix, Df,List)
+## Possibility 1: Create dataset 
+###             2: Use built-in dataset
+###           3: import dataset
 rm(list=ls())
 #required packages and data;
 library(datasets)  # Load/unload base packages manually
