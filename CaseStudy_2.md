@@ -1,7 +1,3 @@
-# CaseStudy_2
-
-doshanth-manideep edited this page 15 hours ago · [3 revisions](https://github.com/bioinfokushwaha/Module-I-WGS-Analysis/wiki/CaseStudy_2/_history)
-
 - Plotting with dataset
 - Purpose : To understand data and explore hidden pattern
 - Requirement: data :(variable, vector, matrix, Df,List)
