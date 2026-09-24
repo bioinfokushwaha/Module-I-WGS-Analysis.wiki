@@ -1,9 +1,12 @@
-Welcome to the Module-I-WGS-Analysis wiki!
+
 <p align="center">
-<h2>Welcome to five day <img width="2157" height="105" alt="image" src="https://github.com/user-attachments/assets/13739094-c8f9-4769-8866-19342ea7e266" />, NIAB, Hyderabad <br>(20th - 24th May 2024)  <br>
+<h2>Welcome to the Five-Day Training Program on Next-Generation Sequencing (NGS) Data Analysis  <br>
+<h3> Module -1: WGS Analysis  and Computational Biology Training Program, 21st September to 25th September  <br>
+
+
          
 </p>
 <br>
 <br>
 
-[[https://github.com/bioinfokushwaha/Livestock_Genomics/blob/master/Image/Rlogo.png]]
+[[ https://github.com/bioinfokushwaha/Module-I-WGS-Analysis/blob/main/Rlogo.png]]
