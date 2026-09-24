@@ -12,5 +12,4 @@
 [[ https://github.com/bioinfokushwaha/Module-I-WGS-Analysis/blob/main/Rlogo.png]]
 
 
-
-[R-Lecture] (https://github.com/bioinfokushwaha/Module-I-WGS-Analysis/blob/8ca64fc38904d20360447e8d345c7bd77b526ebe/R_WGSCourse.pptx)
+[R-Lecture Slides](https://github.com/bioinfokushwaha/Module-I-WGS-Analysis/blob/8ca64fc38904d20360447e8d345c7bd77b526ebe/R_WGSCourse.pptx)
